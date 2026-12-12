@@ -8,12 +8,13 @@
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=44&lines=Full-stack+engineer+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Python;Designing+ERP%2C+CRM+%26+real-time+inventory+platforms;Shipping+on+web%2C+Android%2C+desktop+%26+browser+extensions;Boring+tech%2C+sharp+UX%2C+measurable+time+saved" alt="Full-stack engineer · Designing ERP, CRM and real-time platforms · Shipping across web, Android, desktop and extensions" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=44&lines=Data+Scientist+%C2%B7+Python+%C2%B7+SQL+%C2%B7+Pandas+%C2%B7+Machine+Learning;Turning+raw+business+data+into+dashboards+%26+decisions;Full-stack+engineer+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+React;Building+with+AI+%C2%B7+ChatGPT+%C2%B7+Claude+%C2%B7+Antigravity" alt="Data Scientist · Turning raw business data into dashboards and decisions · Full-stack engineer · Building with AI: ChatGPT, Claude, Antigravity" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Love972-crypto&color=7C3AED&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/badge/16-PUBLIC_REPOS-0B0F19?style=for-the-badge&labelColor=0891B2" alt="16 public repos" />
+  <img src="https://img.shields.io/badge/DATA_SCIENCE-ANALYTICS_%C2%B7_ML-0B0F19?style=for-the-badge&labelColor=0891B2" alt="Data science: analytics and ML" />
+  <img src="https://img.shields.io/badge/16-PUBLIC_REPOS-0B0F19?style=for-the-badge&labelColor=7C3AED" alt="16 public repos" />
   <img src="https://img.shields.io/badge/SHIPPING-IN_PRODUCTION-0B0F19?style=for-the-badge&labelColor=059669" alt="Shipping in production" />
 </p>
 
@@ -25,15 +26,44 @@
   <img src="./assets/title-about-dark.svg" width="100%" alt="About" />
 </picture>
 
-<img src="./assets/about.svg" width="100%" alt="whoami: love972, full-stack engineer. Builds ERP, CRM, commerce and real-time dashboards. Core: TypeScript, Node.js, React, Python, SQL. Ships on Linux, Nginx, PM2, Cloudflare Workers and Vercel." />
+<img src="./assets/about.svg" width="100%" alt="whoami: love972, data scientist and full-stack engineer. Data analysis, KPIs, dashboards, forecasting and ML with Python, Pandas, NumPy, SQL, Jupyter and Excel. Builds ERP, CRM and commerce systems. Uses ChatGPT, Claude and Antigravity." />
 
 <br/><br/>
 
-<!-- ======================= 02 · TECH STACK ======================= -->
+<!-- ======================= 02 · WHAT I DO ======================= -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/title-do-light.svg" />
+  <img src="./assets/title-do-dark.svg" width="100%" alt="What I Do" />
+</picture>
+
+<img src="./assets/pillars.svg" width="100%" alt="What I do: 1. Data Science and Analytics (primary focus): Python, Pandas, SQL, ML. 2. Full-Stack Engineering: TypeScript, Node.js, React. 3. AI-powered building: ChatGPT, Claude, Antigravity." />
+
+<br/><br/>
+
+<!-- ======================= 03 · TECH STACK ======================= -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/title-stack-light.svg" />
   <img src="./assets/title-stack-dark.svg" width="100%" alt="Tech Stack" />
 </picture>
+
+<p align="center"><sub><code>DATA SCIENCE · ANALYTICS</code></sub><br/><br/>
+  <img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-1E293B?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-1E293B?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Jupyter-1E293B?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/scikit--learn-1E293B?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-1E293B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNERBQkNGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMgM3YxOGgxOE03IDE1bDQtNSAzIDMgNS03Ii8%2BPC9zdmc%2B" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL" />
+  <img src="https://img.shields.io/badge/Excel-1E293B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iMiIgZmlsbD0iIzIxNzM0NiIvPjxwYXRoIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjYiIGQ9Ik0zIDloMThNMyAxNWgxOE05IDN2MTgiLz48L3N2Zz4%3D" alt="Excel" />
+  <img src="https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/OpenCV-1E293B?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+</p>
+
+<p align="center"><sub><code>AI TOOLS</code></sub><br/><br/>
+  <img src="https://img.shields.io/badge/ChatGPT-1E293B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTQgM2gxNmEyIDIgMCAwIDEgMiAydjExYTIgMiAwIDAgMS0yIDJIOWwtNSA0di00YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yem0zIDYuNWExLjUgMS41IDAgMSAwIDAgMyAxLjUgMS41IDAgMCAwIDAtM3ptNSAwYTEuNSAxLjUgMCAxIDAgMCAzIDEuNSAxLjUgMCAwIDAgMC0zem01IDBhMS41IDEuNSAwIDEgMCAwIDMgMS41IDEuNSAwIDAgMCAwLTN6Ii8%2BPC9zdmc%2B" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude-1E293B?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
+  <img src="https://img.shields.io/badge/Antigravity-1E293B?style=for-the-badge&logo=google&logoColor=4285F4" alt="Antigravity" />
+</p>
 
 <p align="center"><sub><code>LANGUAGES</code></sub><br/><br/>
   <picture>
@@ -78,7 +108,7 @@
 
 <br/>
 
-<!-- ======================= 03 · FEATURED WORK ======================= -->
+<!-- ======================= 04 · FEATURED WORK ======================= -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/title-work-light.svg" />
   <img src="./assets/title-work-dark.svg" width="100%" alt="Featured Work" />
@@ -109,7 +139,7 @@
 
 <br/>
 
-<!-- ======================= 04 · GITHUB ANALYTICS ======================= -->
+<!-- ======================= 05 · GITHUB ANALYTICS ======================= -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/title-stats-light.svg" />
   <img src="./assets/title-stats-dark.svg" width="100%" alt="GitHub Analytics" />
