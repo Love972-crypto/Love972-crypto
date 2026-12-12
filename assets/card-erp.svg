@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="sunaar-erp: Role-aware ERP for a multi-branch retail chain: live stock, sales, incentives, CRM calling and payroll.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B16"/><stop offset="1" stop-color="#0E1428"/></linearGradient>
+  <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#22D3EE" stop-opacity=".30"/><stop offset=".6" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="600" height="250" rx="20"/></clipPath>
+</defs>
+<style>
+  .mono{font-family:'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SFMono-Regular',Menlo,monospace} .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif}
+  @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}} .g{animation:breathe 5s ease-in-out infinite}
+  @keyframes sweep{from{transform:translateX(-600px)}to{transform:translateX(600px)}} .s{animation:sweep 6s ease-in-out infinite}
+</style>
+<g clip-path="url(#c)">
+  <rect width="600" height="250" fill="url(#bg)"/>
+  <rect class="g" width="600" height="250" fill="url(#glow)"/>
+  <rect class="s" x="0" y="0" width="600" height="2" fill="url(#edge)"/>
+</g>
+<rect x=".5" y=".5" width="599" height="249" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity=".10"/>
+<circle cx="40" cy="44" r="5" fill="#22D3EE"/>
+<text x="54" y="49" class="mono" font-size="12.5" letter-spacing="2" fill="#22D3EE">ERP PLATFORM</text>
+<text x="34" y="92" class="sans" font-size="31" font-weight="700" letter-spacing="-.5" fill="#F8FAFC">sunaar-erp</text>
+<g transform="translate(548 34)" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18L18 4M8 4h10v10"/></g>
+<text x="34" y="132" class="sans" font-size="17" fill="#94A3B8">Role-aware ERP for a multi-branch retail chain: live</text><text x="34" y="157" class="sans" font-size="17" fill="#94A3B8">stock, sales, incentives, CRM calling and payroll.</text>
+<rect x="34" y="190" width="81" height="30" rx="8" fill="#22D3EE" fill-opacity=".10" stroke="#22D3EE" stroke-opacity=".35"/><text x="74.3" y="210" text-anchor="middle" class="mono" font-size="13.5" fill="#22D3EE">Node.js</text><rect x="123" y="190" width="64" height="30" rx="8" fill="#22D3EE" fill-opacity=".10" stroke="#22D3EE" stroke-opacity=".35"/><text x="154.9" y="210" text-anchor="middle" class="mono" font-size="13.5" fill="#22D3EE">React</text><rect x="195" y="190" width="105" height="30" rx="8" fill="#22D3EE" fill-opacity=".10" stroke="#22D3EE" stroke-opacity=".35"/><text x="247.7" y="210" text-anchor="middle" class="mono" font-size="13.5" fill="#22D3EE">SQL Server</text><rect x="308" y="190" width="105" height="30" rx="8" fill="#22D3EE" fill-opacity=".10" stroke="#22D3EE" stroke-opacity=".35"/><text x="360.7" y="210" text-anchor="middle" class="mono" font-size="13.5" fill="#22D3EE">PostgreSQL</text>
+</svg>

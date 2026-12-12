@@ -1,123 +1,138 @@
 <!-- ============================================================
      Love972-crypto — GitHub Profile README
-     Yeh file "Love972-crypto/Love972-crypto" naam ki repo mein
-     README.md ke naam se jaayegi. Tab GitHub profile par dikhegi.
+     Banner, terminal, titles and project cards are animated SVGs in /assets.
      ============================================================ -->
 
+<a href="https://github.com/Love972-crypto">
+  <img src="./assets/hero.svg" width="100%" alt="Love972 — Full-stack engineer. Engineering full-stack systems that run real businesses." />
+</a>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2937&height=150&section=header&text=Welcome%20to%20Love972's%20GitHub&fontColor=ffffff&fontSize=34&fontAlignY=45&desc=Building%20software%20for%20the%20jewellery%20business&descAlignY=72&descSize=15" alt="Welcome banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=44&lines=Full-stack+engineer+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Python;Designing+ERP%2C+CRM+%26+real-time+inventory+platforms;Shipping+on+web%2C+Android%2C+desktop+%26+browser+extensions;Boring+tech%2C+sharp+UX%2C+measurable+time+saved" alt="Full-stack engineer · Designing ERP, CRM and real-time platforms · Shipping across web, Android, desktop and extensions" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=8B949E&center=true&vCenter=true&width=520&lines=ERP+%7C+Stock+%7C+Automation;React+%2B+Node.js+%2B+SQL;Turning+shop+problems+into+software" alt="Typing intro" />
+  <img src="https://komarev.com/ghpvc/?username=Love972-crypto&color=7C3AED&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/badge/16-PUBLIC_REPOS-0B0F19?style=for-the-badge&labelColor=0891B2" alt="16 public repos" />
+  <img src="https://img.shields.io/badge/SHIPPING-IN_PRODUCTION-0B0F19?style=for-the-badge&labelColor=059669" alt="Shipping in production" />
 </p>
 
----
+<br/>
 
-<h3 align="center">🔗 Connect with me</h3>
+<!-- ======================= 01 · ABOUT ======================= -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/title-about-light.svg" />
+  <img src="./assets/title-about-dark.svg" width="100%" alt="About" />
+</picture>
 
-<p align="center">
-  <a href="https://github.com/Love972-crypto"><img src="https://img.shields.io/badge/GitHub-Love972--crypto-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Apne links yahan daalo, phir is comment ki pehli aur aakhri line hata do:
-  <a href="https://www.linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/YOUR-ID"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  -->
+<img src="./assets/about.svg" width="100%" alt="whoami: love972, full-stack engineer. Builds ERP, CRM, commerce and real-time dashboards. Core: TypeScript, Node.js, React, Python, SQL. Ships on Linux, Nginx, PM2, Cloudflare Workers and Vercel." />
+
+<br/><br/>
+
+<!-- ======================= 02 · TECH STACK ======================= -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/title-stack-light.svg" />
+  <img src="./assets/title-stack-dark.svg" width="100%" alt="Tech Stack" />
+</picture>
+
+<p align="center"><sub><code>LANGUAGES</code></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,dart,html,css&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,java,dart,html,css&theme=dark" alt="TypeScript, JavaScript, Python, Java, Dart, HTML, CSS" />
+  </picture>
 </p>
 
----
-
-<h2 align="center">About me</h2>
-
-<p align="center">
-  Hi, I'm <b>Love972</b> 👋 — a developer building practical software for the jewellery business:<br/>
-  ERP systems, stock tracking, photo tagging and everyday automation.<br/>
-  I like tools that save real time on the shop floor.
+<p align="center"><sub><code>FRONTEND · MOBILE</code></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,flutter,androidstudio&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,flutter,androidstudio&theme=dark" alt="React, Next.js, Vite, Flutter, Android" />
+  </picture>
 </p>
 
-<p align="center">
-  <b>Full-Stack Developer</b><br/>
-  React · Node.js · Express · SQL<br/>
-  Business automation & internal tools<br/>
-  Python for scripts and data work
+<p align="center"><sub><code>BACKEND · DATA · AI</code></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mysql,sqlite,supabase,opencv&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mysql,sqlite,supabase,opencv&theme=dark" alt="Node.js, Express, FastAPI, PostgreSQL, MySQL, SQLite, Supabase, OpenCV" />
+  </picture>
 </p>
 
----
-
-<h2 align="center">Technologies</h2>
-
-<h4 align="center">Core</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
-<h4 align="center">Frameworks & Libraries</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/React_Query-161b22?style=flat-square&logo=reactquery&logoColor=FF4154" alt="React Query" />
-  <img src="https://img.shields.io/badge/Capacitor-161b22?style=flat-square&logo=capacitor&logoColor=119EFF" alt="Capacitor" />
-</p>
-
-<h4 align="center">Databases & Deployment</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQL_Server-161b22?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/PM2-161b22?style=flat-square&logo=pm2&logoColor=2B037A" alt="PM2" />
-  <img src="https://img.shields.io/badge/Linux_VPS-161b22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux VPS" />
-</p>
-
----
-
-<h2 align="center">Projects</h2>
-
-<p align="center">
-  <a href="https://github.com/Love972-crypto/sunaar-erp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=sunaar-erp&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="sunaar-erp" />
-  </a>
-  <a href="https://github.com/Love972-crypto/sunaar-crm">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=sunaar-crm&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="sunaar-crm" />
-  </a>
-  <a href="https://github.com/Love972-crypto/sunaar-stock-site">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=sunaar-stock-site&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="sunaar-stock-site" />
-  </a>
-  <a href="https://github.com/Love972-crypto/jewellery-photo-tagger">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=jewellery-photo-tagger&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="jewellery-photo-tagger" />
-  </a>
-  <!-- Nayi repo daalne ke liye: neeche wala block copy karo, REPO-NAAM badlo, aur is comment ki pehli aur aakhri line hata do.
-  <a href="https://github.com/Love972-crypto/REPO-NAAM">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=REPO-NAAM&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="REPO-NAAM" />
-  </a>
-  -->
-</p>
-
----
-
-<h2 align="center">Statistics</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Love972-crypto&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=ffffff" alt="Most used languages" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Love972-crypto&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=ffffff" alt="GitHub stats" />
-</p>
-
-<h3 align="center">🔥 Contribution Streak</h3>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Love972-crypto&theme=github-dark-blue&background=0d1117&border=30363d&ring=F5A623&fire=F5A623&currStreakLabel=F5A623" alt="Contribution streak" />
-</p>
-
-<h3 align="center">📈 Contribution Graph</h3>
-<p align="center">
-  <img src="https://github-readme-activity-graph-two.vercel.app/graph?username=Love972-crypto&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=false&hide_border=false&border_color=30363d" alt="Contribution graph" />
+<p align="center"><sub><code>INFRA · DEVOPS</code></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,nginx,cloudflare,vercel,git,github,githubactions&theme=light" />
+    <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,vercel,git,github,githubactions&theme=dark" alt="Linux, Nginx, Cloudflare, Vercel, Git, GitHub, GitHub Actions" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Love972-crypto&color=30363d&style=flat-square&label=Profile+views" alt="Profile views" />
+  <img src="https://img.shields.io/badge/SQL_Server-0B0F19?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Fastify-0B0F19?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-0B0F19?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle ORM" />
+  <img src="https://img.shields.io/badge/Turso-0B0F19?style=flat-square&logo=turso&logoColor=4FF8D2" alt="Turso" />
+  <img src="https://img.shields.io/badge/WebSockets-0B0F19?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/WebCrypto-0B0F19?style=flat-square&logo=letsencrypt&logoColor=34D399" alt="WebCrypto" />
+  <img src="https://img.shields.io/badge/PWA-0B0F19?style=flat-square&logo=pwa&logoColor=A78BFA" alt="PWA" />
+  <img src="https://img.shields.io/badge/PM2-0B0F19?style=flat-square&logo=pm2&logoColor=white" alt="PM2" />
+  <img src="https://img.shields.io/badge/WhatsApp_API-0B0F19?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp API" />
+  <img src="https://img.shields.io/badge/n8n-0B0F19?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" />
 </p>
+
+<br/>
+
+<!-- ======================= 03 · FEATURED WORK ======================= -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/title-work-light.svg" />
+  <img src="./assets/title-work-dark.svg" width="100%" alt="Featured Work" />
+</picture>
+
+<p align="center">
+  <a href="https://github.com/Love972-crypto/sunaar-erp"><img src="./assets/card-erp.svg" width="49%" alt="sunaar-erp — role-aware ERP for a multi-branch retail chain" /></a><a href="https://github.com/Love972-crypto/sunaar-crm"><img src="./assets/card-crm.svg" width="49%" alt="sunaar-crm — multi-tenant CRM + HRMS" /></a>
+  <a href="https://github.com/Love972-crypto/shop.sunaar"><img src="./assets/card-shop.svg" width="49%" alt="shop.sunaar — commerce platform" /></a><a href="https://github.com/Love972-crypto/sunaar-bullion-portal"><img src="./assets/card-bullion.svg" width="49%" alt="sunaar-bullion-portal — real-time trading desk" /></a>
+  <a href="https://github.com/Love972-crypto/sunaar-vendor-portal"><img src="./assets/card-vendor.svg" width="49%" alt="sunaar-vendor-portal — cryptographic event capture" /></a><a href="https://github.com/Love972-crypto/sunaar-bot"><img src="./assets/card-bot.svg" width="49%" alt="sunaar-bot — AI assistant" /></a>
+  <a href="https://github.com/Love972-crypto/sunaar-stock-site"><img src="./assets/card-stock.svg" width="49%" alt="sunaar-stock-site — live inventory" /></a><a href="https://github.com/Love972-crypto/jewellery-photo-tagger"><img src="./assets/card-vision.svg" width="49%" alt="jewellery-photo-tagger — computer vision pipeline" /></a>
+</p>
+
+<details>
+<summary><b>More projects</b> &nbsp;<sub>(7 more)</sub></summary>
+<br/>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [bullion-rate-board](https://github.com/Love972-crypto/bullion-rate-board) | Real-time rate board: buy/sell per karat with GST, history and CSV export, pushed over WebSockets | FastAPI · SQLAlchemy · React · Vite |
+| [sunaar-bullion-extension](https://github.com/Love972-crypto/sunaar-bullion-extension) | Manifest V3 extension that captures trade attempts and confirmed orders as P-256 signed events | React · Vite · MV3 · n8n |
+| [sunaar-bullion-android](https://github.com/Love972-crypto/sunaar-bullion-android) | Android client with a locked WebView, Keystore-signed intents and background reporting | Java · Android Keystore · WorkManager |
+| [sunaar-the-jeweller](https://github.com/Love972-crypto/sunaar-the-jeweller) | Storefront with transparent price breakdowns, appointments and a fail-safe catalogue adapter | Next.js · Supabase · Cloudflare Workers |
+| [chandi-ghar](https://github.com/Love972-crypto/chandi-ghar) | Mobile-first storefront and owner dashboard on an edge SQLite database | Next.js · Turso / libSQL · Vercel |
+| [lumeine-storefront](https://github.com/Love972-crypto/lumeine-storefront) | Cinematic demo storefront with filters, bag, wishlist and GSAP motion | Next.js · GSAP · Cloudflare Workers |
+| [sunaar-payslip-automation](https://github.com/Love972-crypto/sunaar-payslip-automation) | Desktop app that turns one bulk salary sheet into Excel + PDF payslips per employee | Python · Tkinter · openpyxl · ReportLab |
+
+</details>
+
+<br/>
+
+<!-- ======================= 04 · GITHUB ANALYTICS ======================= -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/title-stats-light.svg" />
+  <img src="./assets/title-stats-dark.svg" width="100%" alt="GitHub Analytics" />
+</picture>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Love972-crypto&show_icons=true&include_all_commits=true&hide_border=false&border_radius=16&bg_color=0B0F19&border_color=1E293B&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1&ring_color=A78BFA" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Love972-crypto&layout=compact&langs_count=8&hide_border=false&border_radius=16&bg_color=0B0F19&border_color=1E293B&title_color=67E8F9&text_color=CBD5E1" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Love972-crypto&background=0B0F19&border=1E293B&stroke=1E293B&ring=A78BFA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=67E8F9&sideLabels=94A3B8&dates=64748B&border_radius=16" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph-two.vercel.app/graph?username=Love972-crypto&bg_color=0B0F19&color=94A3B8&title_color=67E8F9&line=67E8F9&point=A78BFA&area=true&area_color=22D3EE&hide_border=false&border_color=1E293B&radius=16&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Love972-crypto/Love972-crypto/output/snake-light.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Love972-crypto/Love972-crypto/output/snake-dark.svg" alt="Contribution snake" />
+</picture>
+
+<br/><br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Let's build something that ships." />
