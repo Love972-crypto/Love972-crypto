@@ -8,7 +8,7 @@
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=44&lines=Data+Scientist+%C2%B7+Python+%C2%B7+SQL+%C2%B7+Pandas+%C2%B7+Machine+Learning;Turning+raw+business+data+into+dashboards+%26+decisions;Full-stack+engineer+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+React" alt="Data Scientist · Turning raw business data into dashboards and decisions · Full-stack engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=44&lines=Data+Scientist+%C2%B7+Python+%C2%B7+SQL+%C2%B7+Pandas+%C2%B7+Machine+Learning;Turning+raw+business+data+into+dashboards+%26+decisions;Full-stack+engineer+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+React;Designing+ERP%2C+CRM+%26+real-time+inventory+platforms" alt="Data Scientist · Turning raw business data into dashboards and decisions · Full-stack engineer · Designing ERP, CRM and real-time inventory platforms" />
 </p>
 
 <p align="center">
