@@ -80,6 +80,15 @@
 <h2 align="center">Projects</h2>
 
 <p align="center">
+  <a href="https://github.com/Love972-crypto/sunaar-erp">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=sunaar-erp&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="sunaar-erp" />
+  </a>
+  <a href="https://github.com/Love972-crypto/sunaar-crm">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=sunaar-crm&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="sunaar-crm" />
+  </a>
+  <a href="https://github.com/Love972-crypto/sunaar-stock-site">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=sunaar-stock-site&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="sunaar-stock-site" />
+  </a>
   <a href="https://github.com/Love972-crypto/jewellery-photo-tagger">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Love972-crypto&repo=jewellery-photo-tagger&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="jewellery-photo-tagger" />
   </a>
